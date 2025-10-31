@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>User Dashboard</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f0f2f5;
+      background-image:url(bunny.png);
+      background-repeat: no-repeat;
+      color: #333;
+    }
+
+    .dashboard {
+      width: 550px;
+      height: 370px;
+      margin: 80px auto;
+      background:transparent;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      padding: 40px;
+      background: rgba(255, 255, 255, 0.1);
+      box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: white;
+
+      text-align: center;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .avatar {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      margin-bottom: 20px;
+      object-fit: cover;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .username {
+      font-size: 50px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .status {
+      font-size: 25px;
+      color: #f5eeee;
+    }
+   
+  </style>
+</head>
+<body>
+  <div class="dashboard">
+    
+    <img src="userimage.png" alt="User Avatar" class="avatar" />
+    <div class="username" id="welcome">Guest</div>
+    <div class="status">You are logged in successfully.</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
